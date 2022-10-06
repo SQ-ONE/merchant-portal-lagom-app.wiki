@@ -1,0 +1,136 @@
+# Merchant Portal APIs
+
+
+#### 1. Get transaction details based on txn type like hold, fraud, etc
+
+    POST  /api/v1/merchant/txn/:txnType/:merchantId
+
+Request
+
+
+Response
+
+    [{
+		"txnId": "TXN8",
+		"caseRefNo": "67887",
+		"txnTimestamp": "2020-05-14T14:18:01.522344",
+		"txnAmount": 300,
+		"ifrmVerdict": "OTP",
+		"investigationStatus": "Open",
+		"channel": "ch123",
+		"txnType": "cASH",
+		"responseCode": "00,Accepted",
+	}]
+
+
+#### 2. Fetch search results based on channel, response code, amount, txn type, txn timestamp
+
+    POST  /api/v1/merchant/txn/:merchantId
+    
+   Request
+
+    {
+            "pageNo":1,
+	    "pageRecords":10,
+	    "filterCondition":[
+	                        {
+				  "key":"search",
+				   "condition":"EQUAL",
+				   "values":["channel", "responseCode", "amount", "txnType", "txnTimestamp]
+			       }	
+		     ]
+        }
+  
+Response
+
+     [{
+		"txnId": "TXN8",
+		"caseRefNo": "67887",
+		"txnTimestamp": "2020-05-14T14:18:01.522344",
+		"txnAmount": 300,
+		"ifrmVerdict": "OTP",
+		"investigationStatus": "Open",
+		"channel": "ch123",
+		"txnType": "cASH",
+		"responseCode": "00,Accepted",
+	},
+        {
+		"txnId": "TXN9",
+		"caseRefNo": "67887",
+		"txnTimestamp": "2020-05-14T14:18:01.522344",
+		"txnAmount": 300,
+		"ifrmVerdict": "OTP",
+		"investigationStatus": "Open",
+		"channel": "ch123",
+		"txnType": "cASH",
+		"responseCode": "00,Accepted",
+	},
+        {
+		"txnId": "TXN10",
+		"caseRefNo": "67887",
+		"txnTimestamp": "2020-05-14T14:18:01.522344",
+		"txnAmount": 300,
+		"ifrmVerdict": "OTP",
+		"investigationStatus": "Open",
+		"channel": "ch123",
+		"txnType": "cASH",
+		"responseCode": "00,Accepted",
+	}
+      ]
+
+
+#### 3. Fetch merchant transaction details
+
+    GET /api/v1/merchant/txn/:txnId/:merchantId
+
+Response
+
+    {
+      "txnDetails": 
+          {
+            "channel": "atm",
+            "customerId": "2",
+            "txnId": "b0",
+            "txnAmount": 32,
+            "txnTimestamp": "2019-10-16 11:13:39",
+            "ifrmVerdict": "Stop",
+            "instrument": "visa card",
+            "location": "Mumbai"
+          }
+      "caseDetails": {
+            "txnResult": "Marked for review ",
+            "violationDetils": "txn risk score greater than 75",
+            "txnId": "b0",
+            "txnAmount": 32,
+            "txnTimestamp": "2019-10-16 11:13:39",
+            "investigatorComment":"Customer provided the evidence"
+      }
+       "caseLogDetails": [
+              { 
+                 "logName":"case created",
+                 "logValue":"Case was created by iFRM"
+              },
+              { 
+                 "logName": "case assigned",
+                 "logValue": "Case assigned to maker for investigation"
+              },
+              { 
+                 "logName":"case closed",
+                 "logValue":"Case was closed by checker"
+              }
+             ]
+  
+    }
+
+#### 4. Get the search criteria list
+    GET  /api/v1/merchant/search/list
+
+Request
+
+
+Response
+
+        {
+		"txnSearchCriteria": ["channel", "responseCode", "amount", "txnType"]
+	}
+
