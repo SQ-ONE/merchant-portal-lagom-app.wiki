@@ -119,11 +119,11 @@ Response
                  "logName":"case closed",
                  "logValue":"Case was closed by checker"
               }
-             ]
+          ]
   
     }
 
-#### 4. Get the search criteria list
+#### 4. Get the txn search criteria list
     GET  /api/v1/merchant/search/list
 
 Response
