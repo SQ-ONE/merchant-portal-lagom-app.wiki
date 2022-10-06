@@ -3,14 +3,13 @@
 
 #### 1. Get transaction details based on txn type like hold, fraud, etc
 
-    POST  /api/v1/merchant/txn/:txnType/:merchantId
-
-Request
+    GET  /api/v1/merchant/txn/:txnType/:merchantId
 
 
 Response
 
-    [{
+    [
+      {
 		"txnId": "TXN8",
 		"caseRefNo": "67887",
 		"txnTimestamp": "2020-05-14T14:18:01.522344",
@@ -20,7 +19,8 @@ Response
 		"channel": "ch123",
 		"txnType": "cASH",
 		"responseCode": "00,Accepted",
-	}]
+	}
+    ]
 
 
 #### 2. Fetch search results based on channel, response code, amount, txn type, txn timestamp
@@ -39,11 +39,12 @@ Response
 				   "values":["channel", "responseCode", "amount", "txnType", "txnTimestamp]
 			       }	
 		     ]
-        }
+     }
   
 Response
 
-     [{
+     [
+       {
 		"txnId": "TXN8",
 		"caseRefNo": "67887",
 		"txnTimestamp": "2020-05-14T14:18:01.522344",
@@ -124,9 +125,6 @@ Response
 
 #### 4. Get the search criteria list
     GET  /api/v1/merchant/search/list
-
-Request
-
 
 Response
 
