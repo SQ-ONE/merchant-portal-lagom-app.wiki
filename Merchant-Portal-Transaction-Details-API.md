@@ -80,7 +80,7 @@ Response
 
 #### 3. Fetch merchant transaction details
 
-    GET api/v1/merchantportal/txn/:txnId/:merchantId
+    GET api/v1/merchantportal/txn/:txnType/:txnId/:merchantId
 
 Response
 
