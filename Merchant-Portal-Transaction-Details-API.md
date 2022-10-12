@@ -34,7 +34,7 @@ Response
 	                        {
 				  "key":"channel",
 				   "condition":"EQUAL",
-				   "values":"upi"
+				   "value":"upi"
 			       }	
 		     ]
      }
