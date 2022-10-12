@@ -32,9 +32,9 @@ Response
     {
 	    "filterCondition":[
 	                        {
-				  "key":"search",
+				  "key":"channel",
 				   "condition":"EQUAL",
-				   "values":["channel", "responseCode", "amount", "txnType", "txnTimestamp]
+				   "values":"upi"
 			       }	
 		     ]
      }
@@ -128,6 +128,6 @@ Response
 Response
 
         {
-		"txnSearchCriteria": ["channel", "responseCode", "amount", "txnType"]
-	}
+	"txnSearchCriteria": ["channel", "responseCode", "txnAmount", "txnTimestamp", "txnType"]
+         }
 
