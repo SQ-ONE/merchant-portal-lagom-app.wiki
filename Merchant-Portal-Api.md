@@ -1,7 +1,7 @@
 
 #### 1. Get Merchant Risk List Type API
 
-    GET   /api/v1/merchantportal/risksetting/merchant/:merchantId
+    GET   /api/v1/merchantportal/risksetting/merchant/:merchantId/partner/:partnerId
 
 Response
 
@@ -13,7 +13,7 @@ Response
 
 #### 1. Updated Merchant Risk List Type API
 
-    POST   /api/v1/merchantportal/risksetting/merchant/:merchantId
+    POST   /api/v1/merchantportal/risksetting/merchant/:merchantId/partner/:partnerId
 
 
 Request
@@ -36,7 +36,7 @@ Response
 
 #### 3.  Get Merchant Business Impact
 
-    `GET   /api/v1/merchantportal/merchant/business/merchantId/:merchantId`
+    `GET   /api/v1/merchantportal/merchant/business/merchantId/:merchantId/partner/:partnerId`
 
 Response
 
@@ -70,6 +70,7 @@ Request
 
     {
       "userName":"testUser",
+       "partnerId": 1,
       "password":"validpassword"
     }
 
@@ -77,6 +78,7 @@ Response
 
     {
       "merchantId": 1,
+      "partnerId": 1,
       "userName": "admin",
       "marchentName":"Dmart",
       "mccCode": 1234,
@@ -97,7 +99,8 @@ Response header
 Request
 
     {
-      "userName":"testUser"
+      "userName":"testUser",
+       "partnerId": 1
     }
 
 Response
@@ -112,3 +115,20 @@ Approve -> updatedRisk
 Reject  -> oldRisk
 Pending -> oldRisk
 `
+
+
+#### 7. Get Partner Id
+
+    GET   /api/v1/merchantportal/getPartners
+
+Response
+
+    [{
+    "id": 1,    
+     "partnerName": "JIO"
+    },
+    {
+    "id": 2,    
+     "partnerName": "UB"
+     
+    }]
