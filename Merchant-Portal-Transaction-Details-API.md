@@ -3,7 +3,7 @@
 
 #### 1. Get transaction details based on txn type like hold, fraud, etc
 
-    GET  api/v1/merchantportal/txn/:txnType/:merchantId
+    GET  api/v1/merchantportal/txn/:txnType/:merchantId/:partnerId
 
 
 Response
@@ -25,7 +25,7 @@ Response
 
 #### 2. Fetch search results based on channel, response code, amount, txn type, txn timestamp
 
-    POST  api/v1/merchantportal/txn/:txnType/:merchantId
+    POST  api/v1/merchantportal/txn/:txnType/:merchantId/:partnerId
     
    Request
 
