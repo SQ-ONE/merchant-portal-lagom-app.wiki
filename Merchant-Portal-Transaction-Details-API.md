@@ -80,7 +80,7 @@ Response
 
 #### 3. Fetch merchant transaction details
 
-    GET api/v1/merchantportal/txn/:txnType/:txnId/:merchantId
+    GET api/v1/merchantportal/txn/:txnType/:txnId/:merchantId/:partnerId
 
 Response
 
@@ -123,7 +123,7 @@ Response
     }
 
 #### 4. Get the txn search criteria list
-    GET  api/v1/merchantportal/search/list
+    GET  api/v1/merchantportal/search/list/:partnerId
 
 Response
 
