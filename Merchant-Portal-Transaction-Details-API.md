@@ -30,13 +30,13 @@ Response
    Request
 
     {
-	    "filterCondition":[
+	    "filterCondition":
 	                        {
 				  "key":"channel",
 				   "condition":"EQUAL",
 				   "value":"upi"
 			       }	
-		     ]
+		     
      }
   
 Response
