@@ -128,6 +128,21 @@ Response
 Response
 
         {
-	"txnSearchCriteria": ["channel", "responseCode", "txnAmount", "txnTimestamp", "txnType"]
-         }
+	"txnSearchCriteria": [{
+		"value": "Channel",
+		"key": "channel"
+	}, {
+		"value": "Response Code",
+		"key": "responseCode"
+	}, {
+		"value": "Transaction Amount",
+		"key": "txnAmount"
+	}, {
+		"value": "Transaction Date",
+		"key": "txnTimestamp"
+	}, {
+		"value": "Transaction Type",
+		"key": "txnType"
+	}]
+}
 
