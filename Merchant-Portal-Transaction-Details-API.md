@@ -98,12 +98,13 @@ Response
           }
       "caseDetails": {
             "txnResult": "Marked for review ",
-            "violationDetils": "txn risk score greater than 75",
+            "violationDetails": "txn risk score greater than 75",
             "txnId": "b0",
             "txnAmount": 32,
             "txnTimestamp": "2019-10-16 11:13:39",
             "investigatorComment":"Customer provided the evidence",
-            "caseId":"8767858"
+            "caseId":"8767858",
+            "investigationStatus": "Open"
       }
        "caseLogDetails": [
               { 
